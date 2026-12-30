@@ -1,0 +1,108 @@
+{
+  "dataset_size": 8000,
+  "churn_rate": 0.1643,
+  "models": {
+    "LogisticRegression": {
+      "cv_roc_auc_mean": 0.8646,
+      "cv_roc_auc_std": 0.0058,
+      "cv_f1_default_mean": 0.5513,
+      "cv_f1_default_std": 0.0149,
+      "cv_precision_mean": 0.4292,
+      "cv_recall_mean": 0.7709,
+      "oof_roc_auc": 0.8645,
+      "best_threshold": 0.71,
+      "oof_f1_opt": 0.5821,
+      "oof_precision_opt": 0.5938,
+      "oof_recall_opt": 0.5708
+    },
+    "DecisionTree": {
+      "cv_roc_auc_mean": 0.8157,
+      "cv_roc_auc_std": 0.0129,
+      "cv_f1_default_mean": 0.4851,
+      "cv_f1_default_std": 0.0251,
+      "cv_precision_mean": 0.364,
+      "cv_recall_mean": 0.729,
+      "oof_roc_auc": 0.8146,
+      "best_threshold": 0.65,
+      "oof_f1_opt": 0.5192,
+      "oof_precision_opt": 0.4996,
+      "oof_recall_opt": 0.5403
+    }
+  },
+  "top_logreg_features": [
+    {
+      "feature": "days_since_last_order",
+      "coef": 0.9802311078804291,
+      "abs_coef": 0.9802311078804291
+    },
+    {
+      "feature": "orders_drop_ratio",
+      "coef": 0.977004454436168,
+      "abs_coef": 0.977004454436168
+    },
+    {
+      "feature": "support_tickets_90d",
+      "coef": 0.680377304985302,
+      "abs_coef": 0.680377304985302
+    },
+    {
+      "feature": "app_sessions_30d",
+      "coef": -0.6568221730711351,
+      "abs_coef": 0.6568221730711351
+    },
+    {
+      "feature": "orders_last_90d",
+      "coef": 0.49446664625908904,
+      "abs_coef": 0.49446664625908904
+    },
+    {
+      "feature": "has_loyalty_card",
+      "coef": -0.40757294596522525,
+      "abs_coef": 0.40757294596522525
+    },
+    {
+      "feature": "payment_failures_90d",
+      "coef": 0.3714598874845047,
+      "abs_coef": 0.3714598874845047
+    },
+    {
+      "feature": "tenure_months",
+      "coef": -0.27639429693297446,
+      "abs_coef": 0.27639429693297446
+    }
+  ],
+  "top_tree_features": [
+    {
+      "feature": "days_since_last_order",
+      "importance": 0.5983048938543354
+    },
+    {
+      "feature": "tickets_per_order",
+      "importance": 0.1354964114677594
+    },
+    {
+      "feature": "app_sessions_30d",
+      "importance": 0.09304458193882793
+    },
+    {
+      "feature": "orders_drop_ratio",
+      "importance": 0.07741637109535122
+    },
+    {
+      "feature": "payment_failures_90d",
+      "importance": 0.04461164455437241
+    },
+    {
+      "feature": "tenure_months",
+      "importance": 0.02753837468931377
+    },
+    {
+      "feature": "orders_last_90d",
+      "importance": 0.008703166960711809
+    },
+    {
+      "feature": "email_open_rate",
+      "importance": 0.00781971518943798
+    }
+  ]
+}
